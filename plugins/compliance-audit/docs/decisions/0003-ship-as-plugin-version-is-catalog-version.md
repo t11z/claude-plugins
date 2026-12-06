@@ -97,7 +97,7 @@ whole design exists to prevent.
    ships for any reference into `.maintenance/`.
 
 2. **The version-bump gate silently always passed after this plugin was
-   consolidated into a marketplace monorepo** (`nullthrone/claude-plugins`,
+   consolidated into a marketplace monorepo** (`t11z/claude-plugins`,
    `plugins/compliance-audit/`). `git diff --name-only` reports paths
    relative to the repo root; both `check_catalog_bump.py` and
    `check_version_sync.py` compared that output against plugin-relative

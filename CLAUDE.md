@@ -1,6 +1,6 @@
 # claude-plugins
 
-This repository is a **Claude Code plugin marketplace** (manifest `name`: `nullthrone`) — a catalog other users add via `/plugin marketplace add nullthrone/claude-plugins`, then install individual plugins from with `/plugin install <plugin>@nullthrone`.
+This repository is a **Claude Code plugin marketplace** (manifest `name`: `t11z`) — a catalog other users add via `/plugin marketplace add t11z/claude-plugins`, then install individual plugins from with `/plugin install <plugin>@t11z`.
 
 ## Structure
 

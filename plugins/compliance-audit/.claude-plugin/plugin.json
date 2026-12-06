@@ -6,8 +6,8 @@
     "name": "Thomas",
     "url": "https://github.com/t11z"
   },
-  "homepage": "https://github.com/nullthrone/claude-plugins/tree/main/plugins/compliance-audit",
-  "repository": "https://github.com/nullthrone/claude-plugins",
+  "homepage": "https://github.com/t11z/claude-plugins/tree/main/plugins/compliance-audit",
+  "repository": "https://github.com/t11z/claude-plugins",
   "license": "MIT",
   "keywords": ["compliance", "bsi", "grundschutz", "cra", "dsgvo", "gdpr", "nis2", "audit", "sbom"]
 }

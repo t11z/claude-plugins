@@ -1,13 +1,13 @@
 {
   "$schema": "https://json.schemastore.org/claude-plugin-marketplace-manifest.json",
-  "name": "nullthrone",
+  "name": "t11z",
   "owner": {
     "name": "Thomas Sprock",
     "email": "bettercallthomas@outlook.com",
-    "url": "https://github.com/nullthrone"
+    "url": "https://github.com/t11z"
   },
   "description": "Claude Code plugin marketplace by Thomas Sprock",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "plugins": [
     {
       "name": "compliance-audit",
@@ -16,7 +16,7 @@
       "version": "0.1.1",
       "author": {
         "name": "Thomas Sprock",
-        "url": "https://github.com/nullthrone"
+        "url": "https://github.com/t11z"
       },
       "license": "MIT",
       "keywords": [
@@ -38,7 +38,7 @@
       "version": "0.1.0",
       "author": {
         "name": "Thomas Sprock",
-        "url": "https://github.com/nullthrone"
+        "url": "https://github.com/t11z"
       },
       "license": "MIT",
       "keywords": [

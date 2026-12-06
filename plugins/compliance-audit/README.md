@@ -15,12 +15,12 @@ before you rely on a run.
 From the marketplace (recommended):
 
 ```
-/plugin marketplace add nullthrone/claude-plugins
-/plugin install compliance-audit@nullthrone
+/plugin marketplace add t11z/claude-plugins
+/plugin install compliance-audit@t11z
 ```
 
-`nullthrone/claude-plugins` is the GitHub repository that hosts the marketplace;
-`@nullthrone` is the marketplace name declared in `.claude-plugin/marketplace.json`.
+`t11z/claude-plugins` is the GitHub repository that hosts the marketplace;
+`@t11z` is the marketplace name declared in `.claude-plugin/marketplace.json`.
 
 Installing gives you three components:
 
@@ -33,9 +33,9 @@ Installing gives you three components:
 To try a clone before it is published, add the checkout directory as a marketplace:
 
 ```
-git clone https://github.com/nullthrone/claude-plugins
+git clone https://github.com/t11z/claude-plugins
 /plugin marketplace add ./claude-plugins
-/plugin install compliance-audit@nullthrone
+/plugin install compliance-audit@t11z
 ```
 
 Validate the manifest and component frontmatter with:
