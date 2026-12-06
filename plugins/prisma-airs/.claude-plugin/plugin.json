@@ -6,8 +6,8 @@
     "name": "Thomas",
     "url": "https://github.com/t11z"
   },
-  "homepage": "https://github.com/nullthrone/claude-plugins/tree/main/plugins/prisma-airs",
-  "repository": "https://github.com/nullthrone/claude-plugins",
+  "homepage": "https://github.com/t11z/claude-plugins/tree/main/plugins/prisma-airs",
+  "repository": "https://github.com/t11z/claude-plugins",
   "license": "MIT",
   "keywords": [
     "prisma-airs", "ai-runtime-security", "palo-alto-networks", "security",

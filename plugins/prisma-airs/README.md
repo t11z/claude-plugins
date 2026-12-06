@@ -14,16 +14,16 @@ inert until `/prisma-airs-setup` runs; see [Limitations](#limitations).
 From the marketplace (recommended):
 
 ```
-/plugin marketplace add nullthrone/claude-plugins
-/plugin install prisma-airs@nullthrone
+/plugin marketplace add t11z/claude-plugins
+/plugin install prisma-airs@t11z
 ```
 
 ### Local / development install
 
 ```
-git clone https://github.com/nullthrone/claude-plugins
+git clone https://github.com/t11z/claude-plugins
 /plugin marketplace add ./claude-plugins
-/plugin install prisma-airs@nullthrone
+/plugin install prisma-airs@t11z
 ```
 
 Validate with `claude plugin validate ./claude-plugins`.

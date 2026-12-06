@@ -28,7 +28,7 @@ version: "0.1.1"
 defaults:
   interval: weekly
   timeout_seconds: 60
-  user_agent: "compliance-audit/0.1 (+https://github.com/nullthrone/claude-plugins)"
+  user_agent: "compliance-audit/0.1 (+https://github.com/t11z/claude-plugins)"
 
 sources:
 

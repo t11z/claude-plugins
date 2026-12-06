@@ -7,13 +7,13 @@ A [Claude Code](https://code.claude.com) plugin marketplace.
 Add this marketplace in Claude Code:
 
 ```
-/plugin marketplace add nullthrone/claude-plugins
+/plugin marketplace add t11z/claude-plugins
 ```
 
 Then install any plugin listed below:
 
 ```
-/plugin install <plugin-name>@nullthrone
+/plugin install <plugin-name>@t11z
 ```
 
 ## Available plugins
@@ -43,7 +43,7 @@ Then install any plugin listed below:
    claude plugin validate .
    ```
 
-6. Commit and push. Existing users pick up the change via `/plugin marketplace update nullthrone`.
+6. Commit and push. Existing users pick up the change via `/plugin marketplace update t11z`.
 
 ## Structure
 

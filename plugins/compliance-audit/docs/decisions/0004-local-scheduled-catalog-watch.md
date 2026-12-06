@@ -11,7 +11,7 @@ supersedes: []
 ## Context and Problem Statement
 
 This plugin was consolidated from its own repository (`t11z/compliance-auditor`)
-into a plugin marketplace monorepo (`nullthrone/claude-plugins`,
+into a plugin marketplace monorepo (`t11z/claude-plugins`,
 `plugins/compliance-audit/`). Its three GitHub Actions workflows were deleted in
 that move — a `.github/workflows/` directory nested under a subdirectory is
 never executed by GitHub, wherever it lives in the tree.
